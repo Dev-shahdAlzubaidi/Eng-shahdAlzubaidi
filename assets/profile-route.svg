@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-labelledby="title">
+<title id="title">Learn, shape, build, refine</title>
+<defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#7b4ce2"/><stop offset="1" stop-color="#e45a9f"/></linearGradient></defs>
+<rect x="1" y="1" width="1198" height="148" rx="22" fill="#fffafd" stroke="#efd6e8"/>
+<path d="M120 73H1080" stroke="url(#g)" stroke-width="3" opacity=".65"/>
+<g font-family="Arial,sans-serif" text-anchor="middle"><g fill="#7b4ce2"><circle cx="150" cy="73" r="25"/><circle cx="450" cy="73" r="25"/></g><g fill="#d84f9c"><circle cx="750" cy="73" r="25"/><circle cx="1050" cy="73" r="25"/></g>
+<g fill="#fff" font-weight="700" font-size="14"><text x="150" y="78">01</text><text x="450" y="78">02</text><text x="750" y="78">03</text><text x="1050" y="78">04</text></g>
+<g fill="#332044" font-weight="700" font-size="16"><text x="150" y="125">Learn</text><text x="450" y="125">Shape</text><text x="750" y="125">Build</text><text x="1050" y="125">Refine</text></g></g>
+</svg>

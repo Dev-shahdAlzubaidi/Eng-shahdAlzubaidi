@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" role="img" aria-labelledby="title">
+<title id="title">Interests: web, mobile, learning, and interface design</title>
+<defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#7b4ce2"/><stop offset="1" stop-color="#e45a9f"/></linearGradient></defs>
+<rect x="1" y="1" width="1198" height="208" rx="24" fill="#fbf7ff" stroke="#ead9f4"/>
+<path d="M155 106C360 8 430 198 600 105S850 16 1045 105" fill="none" stroke="url(#g)" stroke-width="2" stroke-dasharray="6 8" opacity=".55"/>
+<g font-family="Arial,sans-serif" text-anchor="middle"><g fill="#7b4ce2"><circle cx="155" cy="106" r="35"/><circle cx="452" cy="106" r="35"/></g><g fill="#d84f9c"><circle cx="748" cy="106" r="35"/><circle cx="1045" cy="106" r="35"/></g>
+<g fill="#fff" font-size="18" font-weight="700"><text x="155" y="113">WEB</text><text x="452" y="113">APP</text><text x="748" y="113">LEARN</text><text x="1045" y="113">UI</text></g>
+<g fill="#34204f" font-size="15" font-weight="600"><text x="155" y="170">Web experiences</text><text x="452" y="170">Mobile concepts</text><text x="748" y="170">Learning tools</text><text x="1045" y="170">Visual details</text></g></g>
+</svg>

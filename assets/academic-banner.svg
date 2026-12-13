@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="370" viewBox="0 0 1200 370" role="img" aria-labelledby="title desc">
+<title id="title">Eng-shahdAlzubaidi — Academic technology portfolio</title>
+<desc id="desc">A dark academic portfolio banner with slowly orbiting violet, blue, and gold points.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07090f"/><stop offset=".55" stop-color="#0d1220"/><stop offset="1" stop-color="#10182a"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#9183d5"/><stop offset=".52" stop-color="#7fa9d9"/><stop offset="1" stop-color="#c8ad6c"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#7565bc" stop-opacity=".26"/><stop offset="1" stop-color="#7565bc" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0v42" fill="none" stroke="#b5c2dc" stroke-opacity=".055" stroke-width="1"/></pattern>
+  <path id="orbit" d="M830 183a137 88 0 1 1 274 0a137 88 0 1 1-274 0" fill="none"/>
+</defs>
+<rect width="1200" height="370" rx="28" fill="url(#bg)"/>
+<rect width="1200" height="370" rx="28" fill="url(#grid)"/>
+<circle cx="977" cy="180" r="220" fill="url(#glow)"/>
+<path d="M68 277H506" stroke="url(#accent)" stroke-width="2"/>
+<path d="M68 288H342" stroke="#8993aa" stroke-opacity=".35" stroke-width="1"/>
+<text x="70" y="116" fill="#edf1f7" font-family="Arial,sans-serif" font-size="48" font-weight="700" letter-spacing=".7">Eng-shahdAlzubaidi</text>
+<text x="72" y="166" fill="#a99be4" font-family="Arial,sans-serif" font-size="18" font-weight="600" letter-spacing="3">INFORMATION TECHNOLOGY · ACADEMIC PORTFOLIO</text>
+<text x="72" y="211" fill="#b8c5d7" font-family="Arial,sans-serif" font-size="18">Software projects, learning systems, and thoughtful interfaces</text>
+<text x="72" y="322" fill="#c8ad6c" font-family="Arial,sans-serif" font-size="12" letter-spacing="3">STUDY  /  DESIGN  /  BUILD</text>
+<g fill="none" stroke="#7fa9d9" stroke-opacity=".22"><ellipse cx="967" cy="183" rx="139" ry="91"/><ellipse cx="967" cy="183" rx="104" ry="67" transform="rotate(-28 967 183)"/><ellipse cx="967" cy="183" rx="68" ry="139" transform="rotate(50 967 183)"/></g>
+<g transform="rotate(0 967 183)"><circle cx="967" cy="183" r="5" fill="#c8ad6c"/><circle cx="967" cy="183" r="5" fill="none" stroke="#c8ad6c" stroke-opacity=".75"><animate attributeName="r" values="7;22;7" dur="5s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".7;0;.7" dur="5s" repeatCount="indefinite"/></circle><circle r="5" fill="#a99be4"><animateMotion dur="22s" repeatCount="indefinite"><mpath href="#orbit"/></animateMotion></circle><circle r="3.5" fill="#c8ad6c"><animateMotion dur="17s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#orbit"/></animateMotion></circle></g>
+<g fill="#d9e2f0"><circle cx="821" cy="67" r="2"><animate attributeName="opacity" values=".25;1;.25" dur="3.7s" repeatCount="indefinite"/></circle><circle cx="1115" cy="97" r="2"><animate attributeName="opacity" values=".2;.9;.2" dur="4.4s" repeatCount="indefinite"/></circle><circle cx="1090" cy="286" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="3.2s" repeatCount="indefinite"/></circle><circle cx="849" cy="300" r="1.5"><animate attributeName="opacity" values=".15;.8;.15" dur="4.1s" repeatCount="indefinite"/></circle></g>
+<path d="M746 59h60M746 69h36M1091 314h47" stroke="url(#accent)" stroke-width="1.5" opacity=".55"/>
+</svg>

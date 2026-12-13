@@ -1,93 +1,90 @@
 <div align="center">
-  <img src="./assets/profile-banner.svg" alt="Eng-shahdAlzubaidi — Information Technology student" width="100%" />
+  <img src="assets/academic-banner.svg" alt="Eng-shahdAlzubaidi — dark academic technology portfolio" width="100%" />
   <br />
-  <a href="https://github.com/Eng-shahdAlzubaidi/Library-Management-System-WinForm"><img src="https://img.shields.io/badge/Featured_Project-Library%20Management-7b4ce2?style=for-the-badge&logo=github&logoColor=white" alt="Featured project" /></a>
-  <img src="https://img.shields.io/badge/Focus-Web%20%26%20Mobile%20Development-d84f9c?style=for-the-badge&logo=codeforces&logoColor=white" alt="Focus" />
-  <img src="https://img.shields.io/badge/Status-Building%20%26%20Learning-b985ec?style=for-the-badge&logo=rocket&logoColor=white" alt="Status" />
+  <img src="assets/icons/csharp.svg" width="48" alt="C sharp" />
+  <img src="assets/icons/html.svg" width="48" alt="HTML" />
+  <img src="assets/icons/css.svg" width="48" alt="CSS" />
+  <img src="assets/icons/javascript.svg" width="48" alt="JavaScript" />
+  <img src="assets/icons/python.svg" width="48" alt="Python" />
+  <img src="assets/icons/dart.svg" width="48" alt="Dart" />
+  <img src="assets/icons/sql-server.svg" width="48" alt="SQL Server" />
+  <br />
+  <sub>Information Technology · Academic Portfolio · Project-Based Learning</sub>
 </div>
 
-<br />
+<p align="center"><img src="assets/animated-divider.svg" alt="Animated violet, blue, and gold divider" width="100%" /></p>
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=20&duration=3200&pause=900&color=D84F9C&center=true&vCenter=true&width=760&lines=Hello%2C+I%27m+Eng-shahdAlzubaidi;Information+Technology+Student;Web+%26+Mobile+Development;Learning%2C+building%2C+and+creating+with+purpose" alt="Animated introduction" />
-</div>
+## 01 / Academic profile
 
-<div align="center"><img src="./assets/constellation.svg" alt="Profile interests constellation" width="100%" /></div>
-<div align="center"><img src="./assets/profile-route.svg" alt="Learning and project route" width="100%" /></div>
+I am an **Information Technology student** interested in web development, mobile application concepts, and digital learning tools. My portfolio brings together software projects, early-stage concepts, and learning resources.
 
-## About me
+I value clear structure, useful features, and visual design that helps people understand what a project does.
 
-I am an **Information Technology student** interested in creating clear, useful digital experiences. My interests include **web development**, **mobile application ideas**, and learning tools that make technical topics easier to explore.
-
-I learn by shaping an idea into a small project, documenting what it can do, and improving it step by step.
-
-<div align="center"><img src="./assets/profile-signal.svg" alt="Learning, building, refining" width="100%" /></div>
-
-## What I like building
+## 02 / Areas of focus
 
 <table>
   <tr>
-    <td width="50%" valign="top"><img src="./assets/profile-stickers/web.svg" width="58" alt="Web experience icon" /><br /><h3>Web experiences</h3>Responsive educational pages, interactive components, and clear user flows.</td>
-    <td width="50%" valign="top"><img src="./assets/profile-stickers/mobile.svg" width="58" alt="Mobile app icon" /><br /><h3>Mobile ideas</h3>Student-focused application concepts and practical tools for everyday workflows.</td>
+    <td width="50%" bgcolor="#0b0e16" valign="top"><img src="assets/icons/academic.svg" width="44" alt="Academic work" /><br /><strong>Academic systems</strong><br /><sub>Tools for learning, student workflows, and organized information.</sub></td>
+    <td width="50%" bgcolor="#0b0e16" valign="top"><img src="assets/icons/html.svg" width="44" alt="Web development" /><br /><strong>Web experiences</strong><br /><sub>Interactive educational content, responsive layouts, and bilingual learning projects.</sub></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><img src="./assets/profile-stickers/learning.svg" width="58" alt="Learning tools icon" /><br /><h3>Learning tools</h3>Projects that help learners explore scientific and technical ideas.</td>
-    <td width="50%" valign="top"><img src="./assets/profile-stickers/visual.svg" width="58" alt="Visual design icon" /><br /><h3>Visual details</h3>Soft purple and rose palettes, clear cards, and approachable interfaces.</td>
+    <td width="50%" bgcolor="#0b0e16" valign="top"><img src="assets/icons/dart.svg" width="44" alt="Mobile application concepts" /><br /><strong>Mobile concepts</strong><br /><sub>Student-focused application planning with Dart and Flutter.</sub></td>
+    <td width="50%" bgcolor="#0b0e16" valign="top"><img src="assets/icons/python-notes.svg" width="44" alt="Programming fundamentals" /><br /><strong>Programming foundations</strong><br /><sub>Python notes, examples, and structured practice.</sub></td>
   </tr>
 </table>
 
-## Featured project
+## 03 / Technologies represented in my repositories
 
-<a href="https://github.com/Eng-shahdAlzubaidi/Library-Management-System-WinForm"><img src="https://img.shields.io/badge/OPEN%20PROJECT-Library%20Management-7b4ce2?style=for-the-badge&logo=github&logoColor=white" alt="Open Library Management System" /></a>
+The icons below link to technologies visible in my public projects or learning resources. Planned projects are labeled as concepts rather than completed applications.
 
-### Library Management System — Windows Forms
+| Icon | Technology | Context |
+|:---:|---|---|
+| <img src="assets/icons/csharp.svg" width="42" alt="C sharp" /> | **C#** | Library system and Windows Forms projects |
+| <img src="assets/icons/html.svg" width="42" alt="HTML" /> <img src="assets/icons/css.svg" width="42" alt="CSS" /> <img src="assets/icons/javascript.svg" width="42" alt="JavaScript" /> | **HTML · CSS · JavaScript** | Interactive educational web project |
+| <img src="assets/icons/python.svg" width="42" alt="Python" /> | **Python** | Beginner learning notes and examples |
+| <img src="assets/icons/dart.svg" width="42" alt="Dart" /> <img src="assets/icons/flutter.svg" width="42" alt="Flutter" /> | **Dart · Flutter** | Planned mobile application concept |
+| <img src="assets/icons/sql-server.svg" width="42" alt="SQL Server" /> | **SQL Server** | Database technology named in the library system project |
+| <img src="assets/icons/git.svg" width="42" alt="Git" /> | **GitHub** | Source repositories and project documentation |
 
-A campus library system for searching books, reserving titles, and managing issue and return workflows. The repository describes separate user and librarian components.
+<p align="center"><img src="assets/animated-divider.svg" alt="Animated divider" width="100%" /></p>
 
-**Technologies and architecture:** C# · Windows Forms · SQL Server · Three-tier architecture
-
-[View the repository](https://github.com/Eng-shahdAlzubaidi/Library-Management-System-WinForm)
-
-## Project portfolio
-
-<table>
-  <tr><th>Project</th><th>What it explores</th><th>Stage or notes</th></tr>
-  <tr><td><a href="https://github.com/Eng-shahdAlzubaidi/Library-Management-System-WinForm"><strong>Library Management System</strong></a></td><td>Book search, reservations, issue and return workflows, and separate user and librarian components.</td><td>C# · Windows Forms · SQL Server · three-tier architecture</td></tr>
-  <tr><td><a href="https://github.com/Dev-Roya/physics-lab"><strong>Physics Lab</strong></a></td><td>Bilingual educational web project with guided activities, conceptual circuits, formulas, meters, calculators, and quizzes.</td><td>Interactive learning front-end; examples are educational, not certified engineering tools.</td></tr>
-  <tr><td><a href="https://github.com/Dev-Roya/My-Uni-Diary"><strong>My Uni Diary</strong></a></td><td>Concept for a student workspace covering courses, assignments, deadlines, files, and progress.</td><td>Flutter application in design and preparation; features are not presented as complete.</td></tr>
-  <tr><td><a href="https://github.com/Dev-Roya/ATHATHI"><strong>ATHATHI</strong></a></td><td>Planned desktop system for furniture records and store operations.</td><td>C# · Windows Forms · design phase; database connection is planned.</td></tr>
-  <tr><td><a href="https://github.com/Dev-Roya/python-basics-notes"><strong>Python Basics Notes</strong></a></td><td>Beginner notes, examples, practice ideas, and a gradual learning roadmap.</td><td>Python learning resource.</td></tr>
-</table>
-
-## Project toolkit
-
-<div align="center">
-  <img src="https://img.shields.io/badge/C%23-7b4ce2?style=flat-square&logo=csharp&logoColor=white" alt="C sharp" />
-  <img src="https://img.shields.io/badge/Windows%20Forms-37215f?style=flat-square&logo=windows&logoColor=white" alt="Windows Forms" />
-  <img src="https://img.shields.io/badge/SQL%20Server-d84f9c?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
-  <img src="https://img.shields.io/badge/HTML%20%2F%20CSS%20%2F%20JavaScript-b985ec?style=flat-square&logo=html5&logoColor=white" alt="Web technologies" />
-  <img src="https://img.shields.io/badge/Dart%20%2F%20Flutter-c653a0?style=flat-square&logo=flutter&logoColor=white" alt="Dart and Flutter concepts" />
-  <img src="https://img.shields.io/badge/Python%20fundamentals-8e6ad8?style=flat-square&logo=python&logoColor=white" alt="Python fundamentals" />
-</div>
-
-These technologies appear across projects and learning resources. Some listed projects are concepts or are still in the design stage.
-
-## How I work
-
-I start by understanding the user or learning goal. I organize the idea into small, clear sections, build or document a first version, and refine it as I learn more.
+## 04 / Selected projects
 
 <table>
-  <tr>
-    <td align="center"><img src="./assets/profile-stickers/learning.svg" width="48" alt="Learn" /><br /><strong>01 · Learn</strong><br /><sub>Understand the goal and tools.</sub></td>
-    <td align="center"><img src="./assets/profile-stickers/visual.svg" width="48" alt="Shape" /><br /><strong>02 · Shape</strong><br /><sub>Plan a clear experience.</sub></td>
-    <td align="center"><img src="./assets/profile-stickers/web.svg" width="48" alt="Build" /><br /><strong>03 · Build</strong><br /><sub>Create a focused first version.</sub></td>
-    <td align="center"><img src="./assets/profile-stickers/mobile.svg" width="48" alt="Refine" /><br /><strong>04 · Refine</strong><br /><sub>Review and improve the details.</sub></td>
-  </tr>
+  <tr><th>Mark</th><th>Project</th><th>Focus</th><th>Status and technology</th></tr>
+  <tr><td><img src="assets/icons/library.svg" width="44" alt="Library system" /></td><td><a href="https://github.com/Eng-shahdAlzubaidi/Library-Management-System-WinForm"><strong>Library Management System</strong></a></td><td>Book search, reservations, issue and return workflows, user and librarian components.</td><td>C# · Windows Forms · SQL Server · three-tier architecture</td></tr>
+  <tr><td><img src="assets/icons/physics.svg" width="44" alt="Physics Lab" /></td><td><a href="https://github.com/Dev-Roya/physics-lab"><strong>Physics Lab</strong></a></td><td>Bilingual interactive learning activities, conceptual circuits, formulas, and quizzes.</td><td>Educational web project; simulations are simplified examples.</td></tr>
+  <tr><td><img src="assets/icons/diary.svg" width="44" alt="My Uni Diary" /></td><td><a href="https://github.com/Dev-Roya/My-Uni-Diary"><strong>My Uni Diary</strong></a></td><td>Planned student workspace for courses, tasks, deadlines, lecture files, and progress.</td><td>Dart · Flutter concept; design and preparation phase.</td></tr>
+  <tr><td><img src="assets/icons/athathi.svg" width="44" alt="ATHATHI" /></td><td><a href="https://github.com/Dev-Roya/ATHATHI"><strong>ATHATHI</strong></a></td><td>Planned desktop system for furniture records and store operations.</td><td>C# · Windows Forms; design phase.</td></tr>
+  <tr><td><img src="assets/icons/python-notes.svg" width="44" alt="Python Basics Notes" /></td><td><a href="https://github.com/Dev-Roya/python-basics-notes"><strong>Python Basics Notes</strong></a></td><td>Beginner explanations, code examples, practice ideas, and a learning roadmap.</td><td>Python learning resource.</td></tr>
 </table>
 
-## CV and contact
+## 05 / Featured system
 
-Read my [CV and project summary](RESUME.md). The profile links to my public project repositories; no email address or other private contact detail is published here.
+### Library Management System
 
-<p align="center"><img src="./assets/profile-divider.svg" alt="Purple and rose divider" width="100%" /></p>
-<p align="center"><sub>Learning with curiosity. Building with care. Improving one project at a time.</sub></p>
+A campus-oriented library system for searching and reserving books and managing issue and return operations. The project description identifies separate user and librarian components, SQL Server, and a three-tier architecture.
+
+<p>
+  <img src="assets/icons/csharp.svg" width="42" alt="C sharp" />
+  <img src="assets/icons/windows-forms.svg" width="42" alt="Windows Forms" />
+  <img src="assets/icons/sql-server.svg" width="42" alt="SQL Server" />
+</p>
+
+[Open the project repository](https://github.com/Eng-shahdAlzubaidi/Library-Management-System-WinForm)
+
+## 06 / Academic roadmap
+
+The roadmap records areas for continued practice rather than completed coursework: strengthen programming fundamentals, build small testable applications, explore database design and web accessibility, and document each project's scope and stage.
+
+See [the detailed project index](PROJECTS.md) and [learning roadmap](docs/learning-roadmap.md).
+
+## 07 / CV and links
+
+- [English CV](RESUME.md)
+- [Project index](PROJECTS.md)
+- [Academic profile notes](docs/academic-profile.md)
+- [GitHub account](https://github.com/Eng-shahdAlzubaidi)
+
+<p align="center"><img src="assets/animated-divider.svg" alt="Animated violet, blue, and gold divider" width="100%" /></p>
+<p align="center"><sub>Study with purpose · Build with clarity · Grow through practice</sub></p>

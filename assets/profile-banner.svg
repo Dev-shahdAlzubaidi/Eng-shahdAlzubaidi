@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
-  <title id="title">Dev-shahdAlzubaidi — Information Technology Student</title>
+  <title id="title">Eng-shahdAlzubaidi — Information Technology Student</title>
   <desc id="desc">Purple and rose profile banner for a technology student and project portfolio.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b1232"/><stop offset=".52" stop-color="#45246d"/><stop offset="1" stop-color="#9e397f"/></linearGradient>
@@ -14,7 +14,7 @@
   <circle cx="1080" cy="205" r="44" fill="none" stroke="#ffd8eb" stroke-width="1.5" opacity=".45"/>
   <circle cx="1080" cy="205" r="25" fill="none" stroke="#ff9acb" stroke-width="2" opacity=".7"/>
   <circle cx="1080" cy="205" r="6" fill="#ffe2ef"/>
-  <text x="76" y="115" fill="#fff8fc" font-family="Arial,sans-serif" font-size="48" font-weight="700" letter-spacing=".5">Dev-shahdAlzubaidi</text>
+  <text x="76" y="115" fill="#fff8fc" font-family="Arial,sans-serif" font-size="48" font-weight="700" letter-spacing=".5">Eng-shahdAlzubaidi</text>
   <text x="79" y="169" fill="#ffd6eb" font-family="Arial,sans-serif" font-size="21" letter-spacing="3">INFORMATION TECHNOLOGY STUDENT</text>
   <text x="79" y="220" fill="#e8d8f2" font-family="Arial,sans-serif" font-size="18">Web development  ·  Mobile ideas  ·  Learning experiences</text>
   <path d="M79 260h235" stroke="url(#line)" stroke-width="3"/>

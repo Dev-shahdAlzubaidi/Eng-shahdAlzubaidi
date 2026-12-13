@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/profile-banner.svg" alt="Dev-shahdAlzubaidi — Information Technology student" width="100%" />
+  <img src="./assets/profile-banner.svg" alt="Eng-shahdAlzubaidi — Information Technology student" width="100%" />
   <br />
   <a href="https://github.com/Eng-shahdAlzubaidi/Library-Management-System-WinForm"><img src="https://img.shields.io/badge/Featured_Project-Library%20Management-7b4ce2?style=for-the-badge&logo=github&logoColor=white" alt="Featured project" /></a>
   <img src="https://img.shields.io/badge/Focus-Web%20%26%20Mobile%20Development-d84f9c?style=for-the-badge&logo=codeforces&logoColor=white" alt="Focus" />
@@ -9,7 +9,7 @@
 <br />
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=20&duration=3200&pause=900&color=D84F9C&center=true&vCenter=true&width=760&lines=Hello%2C+I%27m+Dev-shahdAlzubaidi;Information+Technology+Student;Web+%26+Mobile+Development;Learning%2C+building%2C+and+creating+with+purpose" alt="Animated introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=20&duration=3200&pause=900&color=D84F9C&center=true&vCenter=true&width=760&lines=Hello%2C+I%27m+Eng-shahdAlzubaidi;Information+Technology+Student;Web+%26+Mobile+Development;Learning%2C+building%2C+and+creating+with+purpose" alt="Animated introduction" />
 </div>
 
 <div align="center"><img src="./assets/constellation.svg" alt="Profile interests constellation" width="100%" /></div>
